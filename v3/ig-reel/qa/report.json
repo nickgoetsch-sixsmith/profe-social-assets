@@ -1,0 +1,362 @@
+[
+ {
+  "id": "v3-hora",
+  "errors": [],
+  "flags": [],
+  "fit": [
+   "question 532 px: ¿Qué hora es?",
+   "answer 455 px: Es la una.",
+   "answer 563 px: Son las tres.",
+   "answer 851 px: Son las cuatro y media."
+  ],
+  "sprites": [
+   "lola x 611-933, y 963-1459 (feet 1456, shadow to 1467)"
+  ],
+  "cues": 19,
+  "probe": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "pix": "yuvj420p",
+   "frames": 420,
+   "acodec": "aac",
+   "channels": 2,
+   "duration": 14.058667,
+   "bytes": 1887948
+  },
+  "loudness": {
+   "I": -15.2,
+   "LRA": 1.6,
+   "peak": -1.8
+  },
+  "band": {
+   "logo": {
+    "y": [
+     227,
+     280
+    ],
+    "x": [
+     85,
+     375
+    ]
+   },
+   "value": {
+    "y": [
+     224,
+     290
+    ],
+    "x": [
+     422,
+     841
+    ]
+   },
+   "pill": {
+    "y": [
+     190,
+     203
+    ]
+   }
+  },
+  "seam_mean_abs_diff": 2.79,
+  "frames": [
+   "out/v3/placements/ig-reel/qa/v3-hora-00.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-01.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-02.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-03.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-04.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-05.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-06.png",
+   "out/v3/placements/ig-reel/qa/v3-hora-07.png"
+  ],
+  "pass": true
+ },
+ {
+  "id": "v3-tiempo",
+  "errors": [],
+  "flags": [
+   "from the v3 spec, not on the original phrase list: ¿Cómo está el tiempo hoy? / Hay sol. / Está lloviendo. / Está nevando. / Hay mucho viento."
+  ],
+  "fit": [
+   "question 823 px: ¿Cómo está el tiempo hoy?",
+   "answer 354 px: Hay sol.",
+   "answer 613 px: Está lloviendo.",
+   "answer 596 px: Está nevando.",
+   "answer 748 px: Hay mucho viento."
+  ],
+  "sprites": [
+   "max x 97-370, y 1043-1458 (feet 1456, shadow to 1468)",
+   "luna x 748-914, y 1099-1458 (feet 1456, shadow to 1475)"
+  ],
+  "cues": 25,
+  "probe": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "pix": "yuvj420p",
+   "frames": 540,
+   "acodec": "aac",
+   "channels": 2,
+   "duration": 18.048,
+   "bytes": 3969711
+  },
+  "loudness": {
+   "I": -15.1,
+   "LRA": 1.3,
+   "peak": -1.8
+  },
+  "band": {
+   "logo": {
+    "y": [
+     227,
+     280
+    ],
+    "x": [
+     85,
+     375
+    ]
+   },
+   "value": {
+    "y": [
+     224,
+     290
+    ],
+    "x": [
+     422,
+     841
+    ]
+   },
+   "pill": {
+    "y": [
+     190,
+     203
+    ]
+   }
+  },
+  "seam_mean_abs_diff": 2.56,
+  "frames": [
+   "out/v3/placements/ig-reel/qa/v3-tiempo-00.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-01.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-02.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-03.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-04.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-05.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-06.png",
+   "out/v3/placements/ig-reel/qa/v3-tiempo-07.png"
+  ],
+  "pass": true
+ },
+ {
+  "id": "v3-navidad",
+  "errors": [],
+  "flags": [],
+  "fit": [],
+  "sprites": [],
+  "cues": 37,
+  "probe": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "pix": "yuvj420p",
+   "frames": 420,
+   "acodec": "aac",
+   "channels": 2,
+   "duration": 14.058667,
+   "bytes": 3552865
+  },
+  "loudness": {
+   "I": -15.1,
+   "LRA": 1.0,
+   "peak": -1.8
+  },
+  "band": {
+   "logo": {
+    "y": [
+     227,
+     280
+    ],
+    "x": [
+     85,
+     375
+    ]
+   },
+   "value": {
+    "y": [
+     224,
+     290
+    ],
+    "x": [
+     422,
+     841
+    ]
+   },
+   "pill": {
+    "y": [
+     190,
+     203
+    ]
+   }
+  },
+  "seam_mean_abs_diff": 2.84,
+  "frames": [
+   "out/v3/placements/ig-reel/qa/v3-navidad-00.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-01.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-02.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-03.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-04.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-05.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-06.png",
+   "out/v3/placements/ig-reel/qa/v3-navidad-07.png"
+  ],
+  "pass": true
+ },
+ {
+  "id": "v3-calendario",
+  "errors": [],
+  "flags": [
+   "cloze prompt not on the list (start of an approved sentence): Ayer fue…",
+   "cloze prompt not on the list (start of an approved sentence): Mañana es…"
+  ],
+  "fit": [
+   "question 622 px: ¿Qué día es hoy?",
+   "answer 548 px: Hoy es lunes.",
+   "question 425 px: Ayer fue…",
+   "answer 746 px: Ayer fue domingo.",
+   "question 487 px: Mañana es…",
+   "answer 794 px: Mañana es martes."
+  ],
+  "sprites": [
+   "manuel x 574-933, y 915-1459 (feet 1456, shadow to 1467)"
+  ],
+  "cues": 15,
+  "probe": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "pix": "yuvj420p",
+   "frames": 360,
+   "acodec": "aac",
+   "channels": 2,
+   "duration": 12.053333,
+   "bytes": 1714616
+  },
+  "loudness": {
+   "I": -15.1,
+   "LRA": 2.2,
+   "peak": -2.0
+  },
+  "band": {
+   "logo": {
+    "y": [
+     227,
+     280
+    ],
+    "x": [
+     85,
+     375
+    ]
+   },
+   "value": {
+    "y": [
+     224,
+     290
+    ],
+    "x": [
+     422,
+     841
+    ]
+   },
+   "pill": {
+    "y": [
+     190,
+     203
+    ]
+   }
+  },
+  "seam_mean_abs_diff": 2.89,
+  "frames": [
+   "out/v3/placements/ig-reel/qa/v3-calendario-00.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-01.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-02.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-03.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-04.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-05.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-06.png",
+   "out/v3/placements/ig-reel/qa/v3-calendario-07.png"
+  ],
+  "pass": true
+ },
+ {
+  "id": "v3-bienvenidos",
+  "errors": [],
+  "flags": [],
+  "fit": [],
+  "sprites": [
+   "manuel x 211-555, y 900-1459 (feet 1456, shadow to 1467)",
+   "lola x 528-829, y 936-1459 (feet 1456, shadow to 1467)",
+   "max x 68-288, y 1124-1458 (feet 1456, shadow to 1466)",
+   "luna x 780-919, y 1159-1458 (feet 1456, shadow to 1472)"
+  ],
+  "cues": 10,
+  "probe": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "pix": "yuvj420p",
+   "frames": 360,
+   "acodec": "aac",
+   "channels": 2,
+   "duration": 12.053333,
+   "bytes": 3751047
+  },
+  "loudness": {
+   "I": -15.1,
+   "LRA": 1.5,
+   "peak": -1.9
+  },
+  "band": {
+   "logo": {
+    "y": [
+     227,
+     280
+    ],
+    "x": [
+     85,
+     375
+    ]
+   },
+   "value": {
+    "y": [
+     224,
+     290
+    ],
+    "x": [
+     422,
+     841
+    ]
+   },
+   "pill": {
+    "y": [
+     190,
+     203
+    ]
+   }
+  },
+  "seam_mean_abs_diff": 2.69,
+  "frames": [
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-00.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-01.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-02.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-03.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-04.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-05.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-06.png",
+   "out/v3/placements/ig-reel/qa/v3-bienvenidos-07.png"
+  ],
+  "pass": true
+ }
+]

@@ -1,0 +1,1 @@
+{"id":"v3-hora","composition":"V3Hora","bed":{"src":"music2/beds/hora.wav","lufs":-20},"still":312,"value":["Free Spanish printables","for class and homeschool"],"question":"¿Qué hora es?","helper":"lola","rounds":[{"h":1,"m":0,"say":"Es la una."},{"h":3,"m":0,"say":"Son las tres."},{"h":4,"m":30,"say":"Son las cuatro y media.","size":66}],"igSafe":true}
